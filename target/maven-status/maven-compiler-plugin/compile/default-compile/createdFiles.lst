@@ -1,0 +1,8 @@
+com\bingo\app\BingoServer$ClientHandler.class
+com\bingo\app\BingoClient.class
+com\bingo\app\BingoApp.class
+com\bingo\app\BingoNumberGenerator.class
+com\bingo\app\BingoApp$1.class
+com\bingo\app\BingoBoard.class
+com\bingo\app\PlayerInfo.class
+com\bingo\app\BingoServer.class
